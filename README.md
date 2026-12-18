@@ -4,8 +4,8 @@ RepoShield is a local-first secret-scanning prototype for source code and GitHub
 
 > **Prototype notice:** RepoShield uses pattern matching and heuristics. A finding does not prove that a credential is valid, and a clean scan does not prove that a repository contains no secrets. Review results manually and rotate any real exposed credential.
 
-**Live demo:** [reposhield-five.vercel.app]()  
-**GitHub:** [rizz-x007/RepoShield](https://github.com/rizz-x007/RepoShield)(https://reprotect.vercel.app/)
+**Live demo:** [[reposhield-five.vercel.app]()](https://reprotect.vercel.app/))  
+**GitHub:** [rizz-x007/RepoShield](https://github.com/rizz-x007/RepoShield)
 
 ## What it does
 
